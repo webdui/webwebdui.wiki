@@ -11,7 +11,7 @@ Welcome to the webwebdui wiki!
 6. [The Project Description](https://github.com/webdui/webwebdui/wiki/The-Project-Description)
 7. [The Budget](https://github.com/webdui/webwebdui/wiki/The-Budget)
 8. [Organizational Information](https://github.com/webdui/webwebdui/wiki/Organizational--Information)
-– Letter Proposal
+9. [Letter Proposal](https://github.com/webdui/webwebdui/wiki/Letter-Proposal)
 10. [Conclusion](https://github.com/webdui/webwebdui/wiki/Conclusion)
 
 Web项目需求说明文档
