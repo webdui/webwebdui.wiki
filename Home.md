@@ -1,6 +1,8 @@
 Welcome to the webwebdui wiki!
 我希望我们组内成员能够积极主动地完成组内任务，做出一个好的社团管理系统！
+
 西电社团——Web项目建议书
+
 – Introduction
 – Gathering Background Information
 – Components of a Proposal
@@ -11,7 +13,9 @@ Welcome to the webwebdui wiki!
 – Organizational Information
 – Letter Proposal
 – Conclusion
+
 Web项目需求说明文档
+
 1. [Web应用功能](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E5%8A%9F%E8%83%BD)
 • 初步的Web应用用户界面（畅晓盼）
 • Web应用运行的软、硬件环境（畅晓盼）
