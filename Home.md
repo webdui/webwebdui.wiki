@@ -1,7 +1,7 @@
 Welcome to the webwebdui wiki!
 我希望我们组内成员能够积极主动地完成组内任务，做出一个好的社团管理系统！
 
-西电社团——Web项目建议书
+在线社团——Web项目建议书
 
 1. [Introduction](https://github.com/webdui/webwebdui/wiki/introduction)
 2. [Background Infromation](https://github.com/webdui/webwebdui/wiki/Background-infromation)
