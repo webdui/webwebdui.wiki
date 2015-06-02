@@ -1,6 +1,6 @@
 Welcome to the webwebdui wiki!
 我希望我们组内成员能够积极主动地完成组内任务，做出一个好的社团管理系统！
-西电社团——Web工程建议书
+西电社团——Web项目建议书
 – Introduction
 – Gathering Background Information
 – Components of a Proposal
@@ -11,3 +11,16 @@ Welcome to the webwebdui wiki!
 – Organizational Information
 – Letter Proposal
 – Conclusion
+Web项目需求说明文档
+• Web应用功能（刘赛）
+• 初步的Web应用用户界面（畅晓盼）
+• Web应用运行的软、硬件环境（畅晓盼）
+• Web应用性能要求（杨宁）
+• Web应用维护的要求（连甜甜）
+• Web应用空间租赁要求（张培妍）
+• Web应用页面总体风格及美工效果（张培妍）
+• 主页面及次页面大概数量（刘薇）
+• 管理及内容录入任务分配（刘赛）
+• 各种页面特殊效果及其数量（刘薇）
+• 项目交付时间及进度安排表（梁露文）
+• 明确项目完成后的维护责任（李蕊）
