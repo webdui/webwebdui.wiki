@@ -4,7 +4,7 @@ Welcome to the webwebdui wiki!
 西电社团——Web项目建议书
 
 1. [Introduction](https://github.com/webdui/webwebdui/wiki/introduction)
-– Gathering Background Information
+2. [Background Infromation](https://github.com/webdui/webwebdui/wiki/Background-infromation)
 – Components of a Proposal
 4. [TheExecutiveSummary](https://github.com/webdui/webwebdui/wiki/TheExecutiveSummary)
 5. [The Statement of Need](https://github.com/webdui/webwebdui/wiki/The-Statement-of-Need)
