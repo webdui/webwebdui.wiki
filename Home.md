@@ -8,7 +8,7 @@ Welcome to the webwebdui wiki!
 – The Statement of Need
 [The Statement of Need](https://github.com/webdui/webwebdui.wiki.git)
 – The Project Description
-[The Project Description](https://github.com/webdui/webwebdui.wiki.git)
+[The Project Description](https://github.com/webdui/webwebdui/wiki/The-Project-Description)
 – The Budget
 – Organizational Information
 – Letter Proposal
