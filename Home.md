@@ -7,7 +7,7 @@ Welcome to the webwebdui wiki!
 4. [TheExecutiveSummary](https://github.com/webdui/webwebdui/wiki/TheExecutiveSummary)
 5. [The Statement of Need](https://github.com/webdui/webwebdui/wiki/The-Statement-of-Need)
 6. [The Project Description](https://github.com/webdui/webwebdui/wiki/The-Project-Description)
-– The Budget
+7. [The Budget](https://github.com/webdui/webwebdui/wiki/The-Budget)
 – Organizational Information
 – Letter Proposal
 – Conclusion
