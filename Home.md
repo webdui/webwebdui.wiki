@@ -5,7 +5,7 @@ Welcome to the webwebdui wiki!
 
 1. [Introduction](https://github.com/webdui/webwebdui/wiki/introduction)
 2. [Background Infromation](https://github.com/webdui/webwebdui/wiki/Background-infromation)
-– Components of a Proposal
+3. [Components of a Proposa](https://github.com/webdui/webwebdui/wiki/Components-of-a-Proposal)
 4. [TheExecutiveSummary](https://github.com/webdui/webwebdui/wiki/TheExecutiveSummary)
 5. [The Statement of Need](https://github.com/webdui/webwebdui/wiki/The-Statement-of-Need)
 6. [The Project Description](https://github.com/webdui/webwebdui/wiki/The-Project-Description)
