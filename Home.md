@@ -6,7 +6,7 @@ Welcome to the webwebdui wiki!
 – Components of a Proposal
 – The Executive Summary
 – The Statement of Need
-[The Statement of Need](https://github.com/webdui/webwebdui.wiki.git)
+[The Statement of Need](https://github.com/webdui/webwebdui/wiki/The-Statement-of-Need)
 – The Project Description
 [The Project Description](https://github.com/webdui/webwebdui/wiki/The-Project-Description)
 – The Budget
