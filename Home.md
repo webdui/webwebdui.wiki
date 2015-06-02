@@ -12,7 +12,7 @@ Welcome to the webwebdui wiki!
 7. [The Budget](https://github.com/webdui/webwebdui/wiki/The-Budget)
 – Organizational Information
 – Letter Proposal
-– Conclusion
+10. [Conclusion](https://github.com/webdui/webwebdui/wiki/Conclusion)
 
 Web项目需求说明文档
 
