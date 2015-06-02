@@ -22,7 +22,7 @@ Web项目需求说明文档
 4. [Web应用性能要求](https://github.com/webdui/webwebdui/wiki/web%E5%BA%94%E7%94%A8%E6%80%A7%E8%83%BD%E8%A6%81%E6%B1%82)
 5. [Web应用维护的要求](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E7%BB%B4%E6%8A%A4%E7%9A%84%E8%A6%81%E6%B1%82)
 6. [Web应用空间租赁要求](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E7%A9%BA%E9%97%B4%E7%A7%9F%E8%B5%81%E8%A6%81%E6%B1%82)
-• Web应用页面总体风格及美工效果（张培妍）
+7. [Web应用界面总体风格及美工效果](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E9%A1%B5%E9%9D%A2%E6%80%BB%E4%BD%93%E9%A3%8E%E6%A0%BC%E5%8F%8A%E7%BE%8E%E5%B7%A5%E6%95%88%E6%9E%9C)
 8. [主页面及次页面大概数量](https://github.com/webdui/webwebdui/wiki/%E4%B8%BB%E9%A1%B5%E9%9D%A2%E5%8F%8A%E6%AC%A1%E9%A1%B5%E9%9D%A2%E5%A4%A7%E6%A6%82%E6%95%B0%E9%87%8F)
 9. [管理及内容录入任务分配](https://github.com/webdui/webwebdui/wiki/%E7%AE%A1%E7%90%86%E5%8F%8A%E5%86%85%E5%AE%B9%E5%BD%95%E5%85%A5%E4%BB%BB%E5%8A%A1%E5%88%86%E9%85%8D)
 • 各种页面特殊效果及其数量（刘薇）
