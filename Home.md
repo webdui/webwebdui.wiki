@@ -17,7 +17,7 @@ Welcome to the webwebdui wiki!
 Web项目需求说明文档
 
 1. [Web应用功能](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E5%8A%9F%E8%83%BD)
-• 初步的Web应用用户界面（畅晓盼）
+2. [初步的Web应用用户界面](https://github.com/webdui/webwebdui/wiki/%E5%88%9D%E6%AD%A5%E7%9A%84WEB%E5%BA%94%E7%94%A8%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2)
 • Web应用运行的软、硬件环境（畅晓盼）
 4. [Web应用性能要求](https://github.com/webdui/webwebdui/wiki/web%E5%BA%94%E7%94%A8%E6%80%A7%E8%83%BD%E8%A6%81%E6%B1%82)
 5. [Web应用维护的要求](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E7%BB%B4%E6%8A%A4%E7%9A%84%E8%A6%81%E6%B1%82)
