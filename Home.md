@@ -12,7 +12,7 @@ Welcome to the webwebdui wiki!
 – Letter Proposal
 – Conclusion
 Web项目需求说明文档
-• Web应用功能（刘赛）
+1. [Web应用功能](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E5%8A%9F%E8%83%BD)
 • 初步的Web应用用户界面（畅晓盼）
 • Web应用运行的软、硬件环境（畅晓盼）
 4. [Web应用性能要求](https://github.com/webdui/webwebdui/wiki/web%E5%BA%94%E7%94%A8%E6%80%A7%E8%83%BD%E8%A6%81%E6%B1%82)
