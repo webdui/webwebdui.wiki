@@ -4,9 +4,9 @@ Welcome to the webwebdui wiki!
 – Introduction
 – Gathering Background Information
 – Components of a Proposal
-# [TheExecutiveSummary](https://github.com/webdui/webwebdui/wiki/TheExecutiveSummary)
-# [The Statement of Need](https://github.com/webdui/webwebdui/wiki/The-Statement-of-Need)
-# [The Project Description](https://github.com/webdui/webwebdui/wiki/The-Project-Description)
+[TheExecutiveSummary](https://github.com/webdui/webwebdui/wiki/TheExecutiveSummary)
+[The Statement of Need](https://github.com/webdui/webwebdui/wiki/The-Statement-of-Need)
+[The Project Description](https://github.com/webdui/webwebdui/wiki/The-Project-Description)
 – The Budget
 – Organizational Information
 – Letter Proposal
