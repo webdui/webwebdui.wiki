@@ -8,7 +8,7 @@ Welcome to the webwebdui wiki!
 – The Statement of Need
 [西电社团——Web工程建议书](https://github.com/webdui/webwebdui.wiki.git)
 – The Project Description
-[西电社团——Web工程建议书](https://github.com/webdui/webwebdui.wiki.git)
+[The Project Description](https://github.com/webdui/webwebdui.wiki.git)
 – The Budget
 – Organizational Information
 – Letter Proposal
