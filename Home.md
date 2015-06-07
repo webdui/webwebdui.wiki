@@ -28,3 +28,15 @@ Web项目需求说明文档
 10. [各种页面特殊效果及其数量](https://github.com/webdui/webwebdui/wiki/%E5%90%84%E7%A7%8D%E9%A1%B5%E9%9D%A2%E6%95%88%E6%9E%9C%E5%8F%8A%E5%85%B6%E6%95%B0%E9%87%8F)
 11. [项目交付时间及进度安排表](https://github.com/webdui/webwebdui/wiki/%E9%A1%B9%E7%9B%AE%E4%BA%A4%E4%BB%98%E6%97%B6%E9%97%B4%E5%8F%8A%E8%BF%9B%E5%BA%A6%E5%AE%89%E6%8E%92%E8%A1%A8)
 12. [项目完成后的维护责任](https://github.com/webdui/webwebdui/wiki/%E9%A1%B9%E7%9B%AE%E5%AE%8C%E6%88%90%E5%90%8E%E7%9A%84%E7%BB%B4%E6%8A%A4%E8%B4%A3%E4%BB%BB)
+
+Web应用建模
+
+1. 功能需求建模，绘制用例图和活动图——（刘赛）
+2. 内容建模，绘制类图和状态图——（梁露文）
+3. 超文本建模，绘制超文本结构模型和访问模型（UWE）——（畅晓盼）
+4. 展示建模，绘制UWE静态建模（页面简单展示模型）、交互图、序列图——（李蕊）
+5. 适应性建模，进行静态建模和动态建模——（张培妍）
+
+Web应用架构
+
+完成Web应用架构
