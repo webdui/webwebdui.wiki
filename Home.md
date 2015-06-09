@@ -42,3 +42,4 @@ Web应用建模
 Web应用架构
 
 完成Web应用架构
+[MVC对J2EE的架构](https://github.com/webdui/webwebdui/wiki/MVC%E5%AF%B9j2ee%E7%9A%84%E5%AE%9E%E7%8E%B0)
