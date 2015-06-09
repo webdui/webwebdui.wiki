@@ -33,6 +33,7 @@ Web应用建模
 
 1. 功能需求建模，绘制用例图和活动图——（刘赛）
 [用例图](https://github.com/webdui/webwebdui/wiki/%E7%94%A8%E4%BE%8B%E5%9B%BE)
+[活动图](https://github.com/webdui/webwebdui/wiki/%E7%94%A8%E4%BE%8B%E5%9B%BE)
 2. 内容建模，绘制类图和状态图——（梁露文）
 3. 超文本建模，绘制超文本结构模型和访问模型（UWE）——（畅晓盼）
 4. 展示建模，绘制UWE静态建模（页面简单展示模型）、交互图、序列图——（李蕊）
