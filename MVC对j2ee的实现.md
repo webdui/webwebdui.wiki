@@ -1,4 +1,5 @@
-![](github-windows://openRepo/https://github.com/webdui/webwebdui?branch=master&filepath=YANGNING.png)
+
+![](https://github.com/webdui/webwebdui/blob/master/YANGNING.png)
 
 模型层：业务逻辑的处理     
 视图层：用户和系统交互的界面      
