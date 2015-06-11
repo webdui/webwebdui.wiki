@@ -40,6 +40,7 @@ Web应用建模
 4. 展示建模，绘制UWE静态建模（页面简单展示模型）、交互图、序列图——（李蕊）
 [静态建模和序列图](https://github.com/webdui/webwebdui/wiki/%E9%9D%99%E6%80%81%E5%BB%BA%E6%A8%A1%EF%BC%8C%E5%BA%8F%E5%88%97%E5%9B%BE)
 5. 适应性建模，进行静态建模和动态建模——（张培妍）
+[适应性建模](https://github.com/webdui/webwebdui/wiki/%E9%80%82%E5%BA%94%E6%80%A7%E5%BB%BA%E6%A8%A1)
 
 Web应用架构
 
