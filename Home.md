@@ -46,3 +46,10 @@ Web应用架构
 
 完成Web应用架构
 [MVC对J2EE的架构](https://github.com/webdui/webwebdui/wiki/MVC%E5%AF%B9j2ee%E7%9A%84%E5%AE%9E%E7%8E%B0)
+
+Web应用设计
+
+1、交互设计
+2、展示设计
+3、内容设计（刘赛、畅晓盼）
+4、功能设计（张培妍、李蕊）
