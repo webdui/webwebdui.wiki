@@ -51,5 +51,7 @@ Web应用设计
 
 1、交互设计（梁露文、杨宁）
 2、展示设计（连甜甜、刘薇）
-3、内容设计（刘赛、畅晓盼）[内容设计](https://github.com/webdui/webwebdui/wiki/%E5%86%85%E5%AE%B9%E8%AE%BE%E8%AE%A1)
+
+3、内容设计（刘赛、畅晓盼）[内容设计] (https://github.com/webdui/webwebdui/wiki/%E5%86%85%E5%AE%B9%E8%AE%BE%E8%AE%A1)
+
 4、功能设计（张培妍、李蕊）
