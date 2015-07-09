@@ -1,7 +1,7 @@
 Welcome to the webwebdui wiki!
 我希望我们组内成员能够积极主动地完成组内任务，做出一个好的社团管理系统！
 
-在线社团——Web项目建议书
+task2 在线社团——Web项目建议书
 
 1. [Introduction](https://github.com/webdui/webwebdui/wiki/introduction)
 2. [Background Infromation](https://github.com/webdui/webwebdui/wiki/Background-infromation)
@@ -14,7 +14,7 @@ Welcome to the webwebdui wiki!
 9. [Letter Proposal](https://github.com/webdui/webwebdui/wiki/Letter-Proposal)
 10. [Conclusion](https://github.com/webdui/webwebdui/wiki/Conclusion)
 
-Web项目需求说明文档
+task3 Web项目需求说明文档
 
 1. [Web应用功能](https://github.com/webdui/webwebdui/wiki/Web%E5%BA%94%E7%94%A8%E5%8A%9F%E8%83%BD)
 2. [初步的Web应用用户界面](https://github.com/webdui/webwebdui/wiki/%E5%88%9D%E6%AD%A5%E7%9A%84WEB%E5%BA%94%E7%94%A8%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2)
@@ -29,7 +29,7 @@ Web项目需求说明文档
 11. [项目交付时间及进度安排表](https://github.com/webdui/webwebdui/wiki/%E9%A1%B9%E7%9B%AE%E4%BA%A4%E4%BB%98%E6%97%B6%E9%97%B4%E5%8F%8A%E8%BF%9B%E5%BA%A6%E5%AE%89%E6%8E%92%E8%A1%A8)
 12. [项目完成后的维护责任](https://github.com/webdui/webwebdui/wiki/%E9%A1%B9%E7%9B%AE%E5%AE%8C%E6%88%90%E5%90%8E%E7%9A%84%E7%BB%B4%E6%8A%A4%E8%B4%A3%E4%BB%BB)
 
-Web应用建模
+task4 Web应用建模
 
 1. 功能需求建模，绘制用例图和活动图——（刘赛）
 [用例图](https://github.com/webdui/webwebdui/wiki/%E7%94%A8%E4%BE%8B%E5%9B%BE)
@@ -42,12 +42,12 @@ Web应用建模
 5. 适应性建模，进行静态建模和动态建模——（张培妍）
 [适应性建模](https://github.com/webdui/webwebdui/wiki/%E9%80%82%E5%BA%94%E6%80%A7%E5%BB%BA%E6%A8%A1)
 
-Web应用架构
+task5 Web应用架构
 
 完成Web应用架构
 [MVC对J2EE的架构](https://github.com/webdui/webwebdui/wiki/MVC%E5%AF%B9j2ee%E7%9A%84%E5%AE%9E%E7%8E%B0)
 
-Web应用设计
+task6 Web应用设计
 
 1、交互设计（梁露文、杨宁）[交互设计](https://github.com/webdui/webwebdui/wiki/%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1)
 
@@ -58,13 +58,13 @@ Web应用设计
 
 4、功能设计（张培妍、李蕊）[功能设计](https://github.com/webdui/webwebdui/wiki/%E5%8A%9F%E8%83%BD%E8%AE%BE%E8%AE%A1)
 
-代码实现
+task7 代码实现
 
 1、前端
 
 2、后台
 
-Web应用测试
+task8 Web应用测试
 
 1、单元测试：（刘薇、杨宁）
 
@@ -76,9 +76,17 @@ Web应用测试
 
 5、安全性测试： （刘赛）
 
-项目展示（实验室展示）
-   
-Web应用运维
+task9 Web应用运维
 
 1、内容维护 （连甜甜、刘薇、杨宁、梁露文）
+
 2、SEO策略分析（刘赛、张培妍、畅晓盼、李蕊）
+
+task10 项目展示（实验室展示）
+
+task11 Web应用性能和可用性分析
+
+1、考虑性能方面的因素，项目中可以采取的策略 （连甜甜、刘薇、杨宁、梁露文）
+
+2、考虑可用性方面的因素，项目中可以采取的策略 （刘赛、张培妍、畅晓盼、李蕊）
+   
