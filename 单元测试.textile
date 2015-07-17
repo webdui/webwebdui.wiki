@@ -2,6 +2,7 @@
  比如我们要测试输入的是空字符串时：
   @Test public void TestUserInput(){ 
 		 String target = ""; 
-		 String result = UserNotes.NotesFormat(target);          assertEquals("", result); 
+		 String result = UserNotes.NotesFormat(target);  
+                 assertEquals("", result); 
  } 
- 如果程序中没有对空字符串进行处理，就会产生错误`
+ 如果程序中没有对空字符串进行处理，就会产生错误
