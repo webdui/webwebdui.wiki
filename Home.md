@@ -90,7 +90,7 @@ task9 Web应用运维
 
 task10 项目展示（实验室展示）
 
-第一次：刘赛PPT展示    张培妍评审
+第一次：刘赛PPT展示 [PPT](https://github.com/webdui/webwebdui/wiki/PPT)   张培妍评审
 
 第二次：连甜甜做前台展示   刘薇做后台展示 
 
