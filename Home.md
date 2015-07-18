@@ -67,6 +67,7 @@ task7 代码实现
 [前端登陆页面](https://github.com/webdui/webwebdui/wiki/%E5%89%8D%E7%AB%AF%E7%99%BB%E9%99%86%E9%A1%B5%E9%9D%A2-%E8%BF%9E%E7%94%9C%E7%94%9C)
 2、后台
 [后台设计](https://github.com/webdui/webwebdui/wiki/%E5%90%8E%E5%8F%B0%E8%AE%BE%E8%AE%A1)
+[登陆注册](https://github.com/webdui/webwebdui/wiki/%E7%99%BB%E9%99%86%E6%B3%A8%E5%86%8C%EF%BC%88java%EF%BC%89)
 
 task8 Web应用测试
 
