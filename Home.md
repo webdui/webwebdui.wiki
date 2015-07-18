@@ -61,24 +61,27 @@ task6 Web应用设计
 task7 代码实现
 
 1、前端
-
+[前端CSS](https://github.com/webdui/webwebdui/wiki/%E5%89%8D%E7%AB%AFCSS-%E8%BF%9E%E7%94%9C%E7%94%9C)
+[前端主页面](https://github.com/webdui/webwebdui/wiki/%E5%89%8D%E7%AB%AF%E4%B8%BB%E9%A1%B5%E9%9D%A2-%E8%BF%9E%E7%94%9C%E7%94%9C-13121070)
+[前端注册页面](https://github.com/webdui/webwebdui/wiki/%E5%89%8D%E7%AB%AF%E6%B3%A8%E5%86%8C%E9%A1%B5%E9%9D%A2-%E8%BF%9E%E7%94%9C%E7%94%9C)
+[前端登陆页面](https://github.com/webdui/webwebdui/wiki/%E5%89%8D%E7%AB%AF%E7%99%BB%E9%99%86%E9%A1%B5%E9%9D%A2-%E8%BF%9E%E7%94%9C%E7%94%9C)
 2、后台
 
 task8 Web应用测试
 
-1、单元测试：（刘薇、杨宁）
+1、单元测试：（刘薇、杨宁）[单元测试](https://github.com/webdui/webwebdui/wiki/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95)
 
 2、功能测试：（畅晓盼、李蕊）
 
 3、性能测试：（梁露文、张培妍）[性能测试](https://github.com/webdui/webwebdui/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%88%E6%A2%81%E9%9C%B2%E6%96%87%E3%80%81%E5%BC%A0%E5%9F%B9%E5%A6%8D%EF%BC%89)
 
-4、WebUI测试： （连甜甜）
+4、WebUI测试： （连甜甜）[WebUI测试](https://github.com/webdui/webwebdui/wiki/WebUI%E6%B5%8B%E8%AF%95-%E8%BF%9E%E7%94%9C%E7%94%9C)
 
 5、安全性测试： （刘赛）[安全性测试](https://github.com/webdui/webwebdui/wiki/%E5%AE%89%E5%85%A8%E6%80%A7%E6%B5%8B%E8%AF%95)
 
 task9 Web应用运维
 
-1、内容维护 （连甜甜、刘薇、杨宁、梁露文）
+1、内容维护 （连甜甜、刘薇、杨宁、梁露文）[内容维护](https://github.com/webdui/webwebdui/wiki/%E5%86%85%E5%AE%B9%E7%BB%B4%E6%8A%A4)
 
 2、SEO策略分析（刘赛、张培妍、畅晓盼、李蕊）[SEO策略分析](https://github.com/webdui/webwebdui/wiki/SEO%E7%AD%96%E7%95%A5%E5%88%86%E6%9E%90)
 
