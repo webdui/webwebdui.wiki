@@ -93,4 +93,4 @@ task11 Web应用性能和可用性分析
 
 2、考虑可用性方面的因素，项目中可以采取的策略 （刘赛、张培妍、畅晓盼、李蕊）[可用性分析](https://github.com/webdui/webwebdui/wiki/%E5%8F%AF%E7%94%A8%E6%80%A7%E5%88%86%E6%9E%90)
    
-task12 为Web应用添加安全性防护策略（组员共同参与）
+task12 为Web应用添加安全性防护策略（组员共同参与）[安全性防护策略](https://github.com/webdui/webwebdui/wiki/%E5%AE%89%E5%85%A8%E6%80%A7%E9%98%B2%E6%8A%A4%E7%AD%96%E7%95%A5)
