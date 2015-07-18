@@ -74,7 +74,7 @@ task8 Web应用测试
 
 1、单元测试：（刘薇、杨宁）[单元测试](https://github.com/webdui/webwebdui/wiki/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95)
 
-2、功能测试：（畅晓盼、李蕊）
+2、功能测试：（畅晓盼、李蕊）[功能测试](https://github.com/webdui/webwebdui/wiki/%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%88%E7%95%85%E6%99%93%E7%9B%BC--%E6%9D%8E%E8%95%8A%EF%BC%89)
 
 3、性能测试：（梁露文、张培妍）[性能测试](https://github.com/webdui/webwebdui/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%88%E6%A2%81%E9%9C%B2%E6%96%87%E3%80%81%E5%BC%A0%E5%9F%B9%E5%A6%8D%EF%BC%89)
 
